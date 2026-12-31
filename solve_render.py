@@ -3,7 +3,7 @@ from pathlib import Path
 
 # path = Path("RapidapplicationDevelopmentWithLLMs/04_seq2seq.ipynb")
 # path = Path("RapidapplicationDevelopmentWithLLMs/03_encoder_task.ipynb")
-path = Path("RapidapplicationDevelopmentWithLLMs/065_running_server.ipynb")
+path = Path("RapidapplicationDevelopmentWithLLMs/08_assessment.ipynb")
 notebook = json.loads(path.read_text(encoding="utf-8"))
 
 # Remove the saved widget state, which GitHub cannot render here.
